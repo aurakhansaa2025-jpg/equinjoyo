@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQUINJOYO - Senjoyo, Mojo, Tegalwaton</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1598974357801-cbca100e65d3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="fixed w-full z-50 p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center bg-white/80 backdrop-blur-md p-4 rounded-2xl shadow-lg">
+            <h1 class="text-2xl font-bold text-emerald-700">EQUINJOYO</h1>
+            <div class="space-x-6 hidden md:flex font-medium">
+                <a href="#" class="hover:text-emerald-600">Jelajah</a>
+                <a href="#" class="hover:text-emerald-600">Layanan</a>
+                <a href="#" class="hover:text-emerald-600">AR Camera</a>
+            </div>
+            <button class="bg-emerald-600 text-white px-6 py-2 rounded-full font-bold">Pesan Jasa</button>
+        </div>
+    </nav>
+
+    <section class="h-screen hero-bg flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-4 drop-shadow-lg">Di Mana Legenda Bertemu Laju Kuda</h2>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">Eksplorasi Senjoyo, Kali Mojo, dan Tegalwaton dalam satu genggaman digital.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-4 rounded-xl font-bold text-lg transition">
+                    <i class="fas fa-camera-retro mr-2"></i> Buka AR Camera
+                </button>
+                <button class="bg-white/20 hover:bg-white/30 backdrop-blur-md px-8 py-4 rounded-xl font-bold text-lg border border-white/50 transition">
+                    Lihat Paket Wisata
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto py-20 px-4">
+        <div class="text-center mb-16">
+            <h3 class="text-3xl font-bold text-gray-800">Tiga Destinasi, Satu Cerita</h3>
+            <div class="w-20 h-1 bg-emerald-500 mx-auto mt-4"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition">
+                <div class="h-48 bg-blue-500 flex items-center justify-center text-white text-4xl"><i class="fas fa-water"></i></div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Senjoyo (Mythical)</h4>
+                    <p class="text-gray-600 text-sm mb-4">Temukan petilasan Joko Tingkir melalui teknologi Augmented Reality yang menghidupkan sejarah.</p>
+                    <span class="text-emerald-600 font-bold">Lihat Legenda &rarr;</span>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition">
+                <div class="h-48 bg-emerald-500 flex items-center justify-center text-white text-4xl"><i class="fas fa-leaf"></i></div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Kali Mojo (Nature)</h4>
+                    <p class="text-gray-600 text-sm mb-4">Nikmati rute jalan kaki menyusuri sungai yang asri dengan panduan audio guide interaktif.</p>
+                    <span class="text-emerald-600 font-bold">Eksplorasi Rute &rarr;</span>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition">
+                <div class="h-48 bg-amber-700 flex items-center justify-center text-white text-4xl"><i class="fas fa-horse"></i></div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Tegalwaton (Sport)</h4>
+                    <p class="text-gray-600 text-sm mb-4">Kenali lebih dekat kuda-kuda tangguh dan pesan sesi foto eksklusif di pacuan kuda terbaik.</p>
+                    <span class="text-emerald-600 font-bold">Info Equestrian &rarr;</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-emerald-900 py-20 text-white px-4">
+        <div class="max-w-4xl mx-auto bg-white/10 p-8 rounded-3xl border border-white/20 backdrop-blur-md">
+            <h3 class="text-3xl font-bold mb-6 text-center">Pesan Paket Pengalaman</h3>
+            <div class="space-y-4">
+                <div class="flex justify-between items-center p-4 bg-white/5 rounded-xl border border-white/10">
+                    <div>
+                        <p class="font-bold">Digital Pass (Akses Full AR)</p>
+                        <p class="text-sm opacity-70">Akses semua konten sejarah & audio guide</p>
+                    </div>
+                    <button class="bg-yellow-500 text-black px-4 py-2 rounded-lg font-bold">Rp 15.000</button>
+                </div>
+                <div class="flex justify-between items-center p-4 bg-white/5 rounded-xl border border-white/10">
+                    <div>
+                        <p class="font-bold">Paket Triad Tour (Guide + Snorkeling)</p>
+                        <p class="text-sm opacity-70">Pemandu lokal untuk 3 lokasi sekaligus</p>
+                    </div>
+                    <button class="bg-yellow-500 text-black px-4 py-2 rounded-lg font-bold">Rp 75.000</button>
+                </div>
+            </div>
+            <p class="mt-6 text-center text-sm opacity-60">*Setiap pembelian berkontribusi pada pelestarian budaya lokal.</p>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 EQUINJOYO Team - Karya Inovasi Siswa Indonesia</p>
+    </footer>
+
+</body>
+</html>
